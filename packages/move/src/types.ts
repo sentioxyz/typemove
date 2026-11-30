@@ -46,7 +46,7 @@ export class TypeDescriptor<T = any> {
     }
     let t2 = t.qname
     if (BUILTIN_TYPES_SET.has(t.qname.toLowerCase())) {
-      t2 = t.qname
+      t2 = t.qname.toLowerCase()
     }
     return t1 === t2
   }
