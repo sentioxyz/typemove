@@ -36,7 +36,7 @@
   },
   "types": "./dist/esm/index.d.ts",
   "dependencies": {
-    "@aptos-labs/ts-sdk": "~7.5.0",
+    "@aptos-labs/ts-sdk": "~8.0.0",
     "@typemove/move": "workspace:*",
     "chalk": "^6.0.1",
     "commander": "^15.1.0",
