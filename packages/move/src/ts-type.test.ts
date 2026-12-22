@@ -1,6 +1,6 @@
 import { describe, test } from 'node:test'
 import { assert } from 'chai'
-import { parseMoveType } from './types.js'
+import { matchType, parseMoveType, TypeDescriptor } from './types.js'
 
 describe('type gen', () => {
   test('type gen for generic', async () => {
@@ -80,6 +80,22 @@ describe('type gen', () => {
     assert(p2.qname === '0x1::sigma_protocol_witness::Witness')
     assert(p2.reference === true)
     assert(ret.qname === '0x1::sigma_protocol_representation_vec::RepresentationVec')
+  })
+
+  test('matchType compares builtin types case-insensitively', async () => {
+    const lower = new TypeDescriptor('u8')
+    const upper = new TypeDescriptor('U8')
+
+    assert(lower.compareQname(upper))
+    assert(matchType(lower, upper))
+    assert(matchType(upper, lower))
+  })
+
+  test('matchType compares builtin type args case-insensitively', async () => {
+    const matcher = parseMoveType('vector<u8>')
+    const resource = parseMoveType('vector<U8>')
+
+    assert(matchType(matcher, resource))
   })
 
   test('closure dependedTypes walks params and return, excludes type parameters', async () => {
