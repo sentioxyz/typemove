@@ -66,7 +66,7 @@ typemove/
 - **Build System**: pnpm workspaces
 - **Package Manager**: pnpm
 - **Testing**: Standard TypeScript testing frameworks
-- **Linting**: ESLint with custom configuration
+- **Linting**: Oxlint (`oxlint.config.mts`)
 - **Formatting**: Prettier
 
 ## Development Workflow

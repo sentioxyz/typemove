@@ -97,12 +97,6 @@ export class AptosCodegen extends AbstractCodegen<MoveModuleBytecode, Event | Mo
       return this.generateTypeForDescriptor(param, module.address)
     })
 
-    const typeParamArg = func.typeParams
-      .map((v, idx) => {
-        return `TypeDescriptor<T${idx}> | string`
-      })
-      .join(',')
-
     // const args = this.generateArgs(module, func)
     const allEmpty = func.typeParams.length === 0 && func.params.length === 0
     const requestArg = allEmpty

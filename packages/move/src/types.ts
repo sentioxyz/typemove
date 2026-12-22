@@ -12,7 +12,7 @@ export type NestedDecodedStruct<A, B extends { data: A }, T> = B & {
   data: DecodedStruct<A, T>
 }
 
-export class TypeDescriptor<T = any> {
+export class TypeDescriptor<_T = any> {
   qname: string
   reference: boolean
   mutable: boolean

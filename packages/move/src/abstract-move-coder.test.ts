@@ -80,7 +80,7 @@ class FlakyAdapter extends ChainAdapter<any, any> {
     return ''
   }
 
-  getData<T>(base: any): any {
+  getData<_T>(base: any): any {
     return {}
   }
 }

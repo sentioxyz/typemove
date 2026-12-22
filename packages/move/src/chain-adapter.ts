@@ -22,5 +22,5 @@ export abstract class ChainAdapter<ModuleType, StructType> {
   abstract getMeaningfulFunctionParams(params: TypeDescriptor[]): TypeDescriptor[]
 
   abstract getType(base: StructType): string
-  abstract getData<T>(base: StructType): any
+  abstract getData<_T>(base: StructType): any
 }

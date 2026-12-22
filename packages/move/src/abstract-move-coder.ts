@@ -262,7 +262,7 @@ export abstract class AbstractMoveCoder<ModuleType, StructType> {
 
   encodeArray(entriesDecoded: any[]): any[] {
     const entries: any[] = []
-    for (const [idx, arg] of entriesDecoded.entries()) {
+    for (const arg of entriesDecoded) {
       entries.push(this.encode(arg))
     }
     return entries

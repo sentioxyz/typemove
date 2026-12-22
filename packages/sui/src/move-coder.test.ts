@@ -36,7 +36,7 @@ describe('Test move coder', () => {
       tx_index: '1694793'
     }
 
-    const res = await coder.decodeType(
+    await coder.decodeType(
       upgradedEvent,
       parseMoveType(
         '0xcb4e1ee2a3d6323c70e7b06a8638de6736982cbdc08317d33e6f098747e2b438::isolated_trading::TradeExecutedV2'
