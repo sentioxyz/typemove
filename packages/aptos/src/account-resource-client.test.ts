@@ -40,7 +40,7 @@ describe('account resource client', () => {
   test('test single resource with wrong pattern', async () => {
     const type = amm.Pool.type(aptos_coin.AptosCoin.type(), ANY_TYPE)
     try {
-      const x = await accountResourceClient.matchExact(ACCOUNT_ADDRESS, type)
+      await accountResourceClient.matchExact(ACCOUNT_ADDRESS, type)
     } catch (e) {
       expect((e as Error).message).to.be.equal('resource type for match call should not contain any type')
     }

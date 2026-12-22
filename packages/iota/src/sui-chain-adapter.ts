@@ -107,7 +107,3 @@ export class IotaChainAdapter extends ChainAdapter<
   //   return validateAndNormalizeAddress(address)
   // }
 }
-
-function getRpcClient(endpoint: string): IotaClient {
-  return new IotaClient({ url: endpoint })
-}

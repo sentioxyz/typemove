@@ -52,7 +52,7 @@ describe('move-call', () => {
   })
 
   test('parameter match', async () => {
-    const res0 = client.view({
+    client.view({
       payload: {
         function: '0x6b3720cd988adeaf721ed9d4730da4324d52364871a68eac62b46d21e4d2fa99::farming::stake_amount',
         functionArguments: ['0x6a351a1034edf0fcd405f421e169c46e7466f2569ce2cb491964843a105d1e1', 0n],
@@ -62,7 +62,7 @@ describe('move-call', () => {
 
     const coder = defaultMoveCoder()
 
-    const arr = coder.encodeArray(['0x6a351a1034edf0fcd405f421e169c46e7466f2569ce2cb491964843a105d1e1', 0n])
+    coder.encodeArray(['0x6a351a1034edf0fcd405f421e169c46e7466f2569ce2cb491964843a105d1e1', 0n])
 
     const res1 = await farming.view.stakeAmount(client, {
       functionArguments: ['0x6a351a1034edf0fcd405f421e169c46e7466f2569ce2cb491964843a105d1e1', 0n]

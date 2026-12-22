@@ -52,7 +52,7 @@ describe('client call of entry or view', () => {
 
   test.skip('build transaction', async () => {
     const account = Account.generate()
-    const res = await _0x1.coin.entry.transfer(client, account, {
+    await _0x1.coin.entry.transfer(client, account, {
       typeArguments: ['0x1::aptos_coin::AptosCoin'],
       functionArguments: ['0x1', 1n]
     })

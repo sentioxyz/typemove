@@ -3,7 +3,6 @@ import { math } from '../builtin/0x2.js'
 import { clob_v2 } from './types/testnet/0xdee9.js'
 
 import { expect } from 'chai'
-import { Ed25519Keypair } from '@mysten/sui/keypairs/ed25519'
 import { Transaction } from '@mysten/sui/transactions'
 import { getGrpcClient, getGrpcFullnodeUrl } from '../sui-chain-adapter.js'
 
@@ -23,9 +22,8 @@ describe('Test Sui call', () => {
   })
 
   test('build transaction', async () => {
-    const _keypair = new Ed25519Keypair()
     const tx = new Transaction()
-    const [_coin] = tx.splitCoins(tx.gas, [100])
+    tx.splitCoins(tx.gas, [100])
     clob_v2.builder.createAccount(tx, [])
     clob_v2.builder.createPool(tx, [1n, 1n, '0x1::coin::USD'], ['coin1', 'coin2'])
 

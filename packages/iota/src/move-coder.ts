@@ -283,7 +283,6 @@ export class MoveCoder extends AbstractMoveCoder<
 
 const DEFAULT_ENDPOINT = 'https://api.mainnet.iota.cafe/'
 const CODER_MAP = new Map<string, MoveCoder>()
-const CHAIN_ID_CODER_MAP = new Map<string, MoveCoder>()
 
 export function defaultMoveCoder(endpoint: string = DEFAULT_ENDPOINT): MoveCoder {
   let coder = CODER_MAP.get(endpoint)
