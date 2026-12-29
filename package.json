@@ -21,7 +21,7 @@
     "oxlint-tsgolint": "7.1.2000",
     "prettier": "^3.10.1",
     "prettier-package-json": "^2.8.0",
-    "prettier-plugin-sh": "^0.20.2",
+    "prettier-plugin-sh": "^0.21.0",
     "semantic-release": "^26.0.1",
     "tsx": "^4.23.15",
     "typescript": "^7.1.2"
@@ -29,5 +29,5 @@
   "engines": {
     "node": ">=26"
   },
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.31.0"
 }
